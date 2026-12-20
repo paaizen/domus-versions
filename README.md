@@ -2,7 +2,7 @@
 
 La maison privée de notre groupe d’amis, pour Windows 10 et 11.
 
-## [Télécharger Domus 1.1.0](https://github.com/paaizen/domus-versions/releases/download/v1.1.0/Domus-1.1.0-Installation.exe)
+## [Télécharger Domus 1.2.0](https://github.com/paaizen/domus-versions/releases/download/v1.2.0/Domus-1.2.0-Installation.exe)
 
 118 Mo. Une seule installation : ensuite, Domus se met à jour toute seule.
 
